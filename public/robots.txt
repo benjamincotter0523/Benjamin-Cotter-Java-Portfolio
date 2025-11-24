@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://benjamincotter.netlify.app/sitemap.xml
