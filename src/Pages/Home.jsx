@@ -104,7 +104,7 @@ const WORDS = [
   "Front End Solutions Architect",
   "Back End Developer"
 ];
-const TECH_STACK = ["JavaScript", "React.js", "Angular", "C#", ".NET", "Azure"];
+const TECH_STACK = ["Angular", "React", "Java", "Spring Framework", "Spring Security", "Maven", "SQL", "AWS", "Azure", "Docker"];
 const SOCIAL_LINKS = [
   { icon: Github, link: "https://github.com/benjamincotter0523" },
   { icon: Linkedin, link: "https://www.linkedin.com/in/Benjamin-cotter-409b70395/" },
@@ -222,7 +222,7 @@ const Home = () => {
                   data-aos="fade-up"
                   data-aos-delay="1000"
                 >
-                  Experienced in designing and building high-performance web applications using .NET Core, React.js, Angular, and C#. Skilled in developing Full-stack solutions, focusing on performance, maintainability, and clean architecture.
+                  Experienced in designing and building high-performance web applications using Spring Framework, React.js, Angular, and Java. Skilled in developing Full-stack solutions, focusing on performance, maintainability, and clean architecture.
                 </p>
 
                 {/* Tech Stack */}

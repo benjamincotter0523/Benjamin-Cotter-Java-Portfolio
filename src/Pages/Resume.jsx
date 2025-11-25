@@ -45,8 +45,11 @@ export default function Resume() {
         <Card>
           <h3 className="text-xl font-semibold text-white mb-3">Summary</h3>
           <p className="text-gray-300 leading-relaxed">
-            Accomplished .NET Developer with 8+ years of experience designing and developing high-performance, scalable web applications using .NET Core, React.js, Angular, and C#.
-            Proven expertise in building Full-stack healthcare and enterprise solutions with a focus on performance, maintainability, and clean architecture. Strong collaborator skilled in Agile delivery, CI/CD pipelines, and cloud deployment.
+            Versatile Senior Java Full Stack Developer with 8+ years of experience designing, developing, and
+            deploying scalable enterprise applications. Expert in Spring Boot microservices, AWS cloud
+            architecture, and data integration (ETL). Proven ability to migrate and modernize legacy systems into
+            secure, cloud-native environments using Docker, Terraform, and CI/CD pipelines. Adept at
+            collaborating across teams to deliver performant, maintainable, and cloud-optimized software solutions.
           </p>
         </Card>
       </div>
@@ -97,47 +100,47 @@ export default function Resume() {
         <Card>
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
             <h3 className="text-xl font-semibold text-white">Crestwave Technologies – Austin, TX</h3>
-            <p className="text-gray-400">Senior .NET / Full-stack Developer · May 2024 – Present</p>
+            <p className="text-gray-400">Senior Java / Full-stack Developer · May 2024 – Present</p>
           </div>
           <ul className="list-disc pl-5 space-y-2">
-            <Bullet>Led Full-stack development of enterprise healthcare and analytics platforms using .NET Core (C#) for backend APIs and React.js/Angular 14 for modern frontends.</Bullet>
-            <Bullet>Designed and implemented RESTful API services integrated with SQL Server and Azure for secure, performant data access.</Bullet>
-            <Bullet>Developed reusable UI components in React.js leveraging TypeScript, Redux, and React Hooks, improving front-end efficiency by 25%.</Bullet>
-            <Bullet>Created and maintained Angular 14 modules for form validation, routing, and state management in hybrid web environments.</Bullet>
-            <Bullet>Integrated backend APIs with authentication/authorization layers (JWT, OAuth2).</Bullet>
-            <Bullet>Participated in code reviews, unit testing (xUnit, Jest), and performance tuning, reducing load times and improving scalability.</Bullet>
-            <Bullet>Collaborated with designers and QA teams in Agile sprints, using Azure DevOps and Git for version control and CI/CD automation.</Bullet>
+            <Bullet>Designed and deployed Spring Boot microservices to AWS ECS and Fargate, integrating with API Gateway, Lambda, and Elastic Load Balancers.</Bullet>
+            <Bullet>Built RESTful APIs for data-driven applications supporting enterprise workflows, ensuring security and scalability.</Bullet>
+            <Bullet>Automated AWS infrastructure provisioning using Terraform and maintained environment consistency through GitLab Runner and CI/CD pipelines.</Bullet>
+            <Bullet>Managed ETL processes for data migration from legacy flat-file systems to Oracle relational databases, improving data accessibility and performance.</Bullet>
+            <Bullet>Configured VPCs, subnets, and routing for secure communication between services.</Bullet>
+            <Bullet>Collaborated with QA teams to implement JUnit, SonarQube, and Jenkins testing pipelines, maintaining 90%+ code coverage.</Bullet>
+            <Bullet>Provided mentorship and code reviews to junior developers on microservices design and AWS best practices.</Bullet>
           </ul>
-          <p className="text-gray-400 mt-3">Tech: .NET Core, C#, React.js, Angular 14, RESTful API, SQL, Azure, TypeScript, xUnit, Jest</p>
+          <p className="text-gray-400 mt-3">Tech: Spring Boot microservices, AWS, Relational Database, JUnit, SonarQube, Jenkins, Javascript, Typscript, React</p>
         </Card>
 
         <Card>
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
             <h3 className="text-xl font-semibold text-white">Nexora Systems – Seattle, WA</h3>
-            <p className="text-gray-400">Full Stack Developer (.NET / Frontend) ·  Aug 2022 - Apr 2024</p>
+            <p className="text-gray-400">Spring Boot / Full-stack Developer ·  Aug 2022 - Apr 2024</p>
           </div>
           <ul className="list-disc pl-5 space-y-2">
-            <Bullet>Developed and optimized data-driven .NET Core web APIs to support healthcare and analytics dashboards.</Bullet>
-            <Bullet>Built interactive React.js frontends for high-volume users, implementing lazy loading, context APIs, and accessibility improvements.</Bullet>
-            <Bullet>Designed modular MVC components integrated with backend microservices and distributed systems.</Bullet>
-            <Bullet>Implemented CI/CD pipelines using GitHub Actions and Azure Pipelines for automated builds and deployments.</Bullet>
-            <Bullet>Worked closely with QA to introduce automated regression tests and SonarQube code-quality metrics.</Bullet>
+            <Bullet>Developed and maintained Java microservices with Spring Boot for distributed analytics systems.</Bullet>
+            <Bullet>Implemented ETL pipelines for ingesting and transforming legacy data into relational stores (Oracle, PostgreSQL).</Bullet>
+            <Bullet>Deployed cloud-native applications to AWS EC2 and EKS (Kubernetes) with Terraform for automated provisioning.</Bullet>
+            <Bullet>Collaborated with DevOps engineers to optimize CI/CD workflows, cutting deployment time by 40%.</Bullet>
+            <Bullet>Conducted performance tuning and debugging using AWS CloudWatch and X-Ray for observability.</Bullet>
           </ul>
-          <p className="text-gray-400 mt-3">Tech: .NET Core, C#, React.js, TypeScript, Context APIs, MVC Components, Docker</p>
+          <p className="text-gray-400 mt-3">Tech: Java microservices, Spring Boot, ETL pipelines, AWS, X-Ray, React.js, TypeScript, Context APIs, Docker</p>
         </Card>
 
         <Card>
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2">
             <h3 className="text-xl font-semibold text-white">InnovaPath Labs – San Francisco, CA</h3>
-            <p className="text-gray-400">Full Stack Developer (Frontend & .NET MVC) · Sep 2019 - Jul 2022</p>
+            <p className="text-gray-400">Java & Data Integration Developer · Sep 2019 - Jul 2022</p>
           </div>
           <ul className="list-disc pl-5 space-y-2">
-            <Bullet>Built .NET MVC applications and AngularJS dashboards for healthcare service management.</Bullet>
-            <Bullet>Designed responsive UI/UX interfaces in HTML5, CSS3, improving accessibility compliance (WCAG 2.1).</Bullet>
-            <Bullet>Integrated backend REST APIs for employee scheduling, reporting, and data visualization.</Bullet>
-            <Bullet>Maintained and upgraded legacy .NET Framework apps to .NET Core environments.</Bullet>
+            <Bullet>Developed backend Java Spring Boot APIs and AngularJS frontends for healthcare scheduling and compliance applications.</Bullet>
+            <Bullet> Integrated ETL pipelines for migrating legacy operational data to relational databases, improving data reliability.</Bullet>
+            <Bullet>Supported REST API development for inter-service communication and external data integrations.</Bullet>
+            <Bullet>Assisted in migration from on-prem servers to AWS EC2, implementing infrastructure-as-code templates.</Bullet>
           </ul>
-          <p className="text-gray-400 mt-3">Tech: .NET Core, REST APIs, UI/UX, HTML5, CSS3, JavaScript</p>
+          <p className="text-gray-400 mt-3">Tech: Java Spring Boot, REST APIs, ETL pipelines, Relational Database, AWS, AngularJS</p>
         </Card>
 
         <Card>

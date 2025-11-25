@@ -135,8 +135,11 @@ const AboutPage = () => {
               data-aos="fade-right"
               data-aos-duration="1500"
             >
-              Accomplished .NET Developer with 8+ years of experience designing and developing high-performance, scalable web applications using .NET Core, React.js, Angular, and C#.
-              Proven expertise in building Full-stack healthcare and enterprise solutions with a focus on performance, maintainability, and clean architecture. Strong collaborator skilled in Agile delivery, CI/CD pipelines, and cloud deployment.
+              Versatile Senior Java Full Stack Developer with 8+ years of experience designing, developing, and
+              deploying scalable enterprise applications. Expert in Spring Boot microservices, AWS cloud
+              architecture, and data integration (ETL). Proven ability to migrate and modernize legacy systems into
+              secure, cloud-native environments using Docker, Terraform, and CI/CD pipelines. Adept at
+              collaborating across teams to deliver performant, maintainable, and cloud-optimized software solutions.
             </p>
 
             {/* Quote Section */}
